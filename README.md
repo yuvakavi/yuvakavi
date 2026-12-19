@@ -64,13 +64,11 @@ Worked on YOLOv5 object detection using PyTorch and OpenCV.
       <b>⚡ Pulse – AI Workflow Automation Agent</b><br>
       AI workflow automation application.<br>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/> <img src="https://img.shields.io/badge/Llama%203-0467DF?style=flat-square&logo=meta&logoColor=white"/><br>
-      <a href="https://github.com/yuvakavi/REPLACE-WITH-REPO-NAME">🔗 Repository</a>
     </td>
     <td width="50%" valign="top">
       <b>🧾 Accountant Agent</b><br>
       Payroll analytics assistant.<br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/LangGraph-7c3aed?style=flat-square"/> <img src="https://img.shields.io/badge/LLMs-0ea5e9?style=flat-square"/><br>
-      <a href="https://github.com/yuvakavi/REPLACE-WITH-REPO-NAME">🔗 Repository</a>
     </td>
   </tr>
   <tr>
@@ -78,13 +76,11 @@ Worked on YOLOv5 object detection using PyTorch and OpenCV.
       <b>🌾 AI Smart Agriculture Tool</b><br>
       Crop recommendation, plant disease support and market-price prediction.<br>
       <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-0ea5e9?style=flat-square"/><br>
-      <a href="https://github.com/yuvakavi/REPLACE-WITH-REPO-NAME">🔗 Repository</a>
     </td>
     <td width="50%" valign="top">
       <b>🌐 Language Translation Tool</b><br>
       Multilingual translation application.<br>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/><br>
-      <a href="https://github.com/yuvakavi/REPLACE-WITH-REPO-NAME">🔗 Repository</a>
     </td>
   </tr>
   <tr>
@@ -92,7 +88,6 @@ Worked on YOLOv5 object detection using PyTorch and OpenCV.
       <b>👁️ YOLOv5 Object Detection</b><br>
       Object detection system.<br>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/><br>
-      <a href="https://github.com/yuvakavi/REPLACE-WITH-REPO-NAME">🔗 Repository</a>
     </td>
     <td width="50%"></td>
   </tr>
