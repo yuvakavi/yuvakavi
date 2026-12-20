@@ -131,5 +131,8 @@ Presented at **ICNGCS 2025** and selected for **Scopus-indexed journal publicati
 <a href="https://leetcode.com/u/yuvasri503/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="https://www.behance.net/yuvasrip"><img src="https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white" alt="Behance"/></a>
 <a href="https://www.instagram.com/____yuva___sri/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://ai-engineer-portfoli-ckaj.bolt.host/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-00BCD4?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 
 > Building practical AI, one project at a time. Open to AI/ML opportunities.
