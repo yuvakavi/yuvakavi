@@ -7,6 +7,9 @@ I have experience in Machine Learning and Deep Learning, and I'm interested in G
 <a href="https://drive.google.com/file/d/1-i6HBI7yH5qIKSO8UgTJS9v1VCrNskL2/view?usp=sharing"><img src="https://img.shields.io/badge/📄%20VIEW%20MY%20RESUME-0ea5e9?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=0b1220" alt="View Resume" height="30"/></a>
 <a href="mailto:y7358040@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7c3aed?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1220" alt="Email" height="30"/></a>
 <img src="https://komarev.com/ghpvc/?username=yuvakavi&label=Profile%20Views&color=0ea5e9&style=for-the-badge&labelColor=0b1220" alt="Profile views" height="30"/>
+<a href="https://ai-engineer-portfoli-ckaj.bolt.host/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-00BCD4?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 
 ## 🚀 Expertise
 
